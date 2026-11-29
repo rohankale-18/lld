@@ -1,0 +1,8 @@
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+a.out
+build/
+data/*.db-journal

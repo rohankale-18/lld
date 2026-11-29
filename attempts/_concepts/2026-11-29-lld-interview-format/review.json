@@ -1,0 +1,20 @@
+{
+  "mode": "coach",
+  "problem": null,
+  "topic": "lld-interview-format",
+  "date": "2026-11-29",
+  "duration_min": 40,
+  "hints_used": 3,
+  "scores": {
+    "requirements": {"score": 3, "note": "Asked about drink types, features and add-ons unprompted; questions a bit open-ended, missed actors (admin) and out-of-scope"},
+    "entities": {"score": 2, "note": "Found Menu, Inventory, Payment, MenuItem; missed Recipe inside MenuItem and the CoffeeMachine coordinator (needed hint)"},
+    "srp": {"score": 3, "note": "Explained unprompted why recipes don't belong in Inventory and why Inventory didn't change for extras"},
+    "extensibility": {"score": 2, "note": "Extras follow-up: first instinct was to modify order(); needed a full walkthrough to reach the Order class"}
+  },
+  "mistakes": [
+    {"tag": "overengineering", "detail": "Proposed Payment with multiple supported types when requirements only said insert money / change / refund"}
+  ],
+  "strengths": ["Went straight to scoping questions", "Clear one-line responsibilities per class", "Grasped SRP reasoning quickly"],
+  "concepts": [{"slug": "lld-interview-format", "status": "ok"}],
+  "notes": "First session. Coach demoed Coffee Machine end to end (coffee_demo.cpp, written by coach). Watch: look for the system-named coordinator class; for follow-ups, ask 'what new thing does this introduce?' before editing existing methods. Env: MinGW g++ 6.3 lacks C++17 -> compile with VS2019 Build Tools cl (vcvars64.bat) until a modern g++ is installed. python not on PATH; use uv run python."
+}
