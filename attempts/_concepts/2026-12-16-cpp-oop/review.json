@@ -1,0 +1,28 @@
+{
+  "mode": "coach",
+  "problem": null,
+  "topic": "cpp-classes-encapsulation",
+  "date": "2026-12-16",
+  "duration_min": 120,
+  "hints_used": 7,
+  "scores": {
+    "cpp_quality": {"score": 3, "note": "Shape: interface, virtual dtor, override, const, explicit, unique_ptr all right unprompted. Garage: needed help on private access, const& vs value params, . vs ->, enum scope; coach applied final return-type refactor on request"},
+    "srp": {"score": 3, "note": "Said Garage owns the spots so it should find+occupy; but printed inside Spot/Garage and returned void until pointed out"},
+    "relationships": {"score": 3, "note": "Composition quiz 3/4 (missed Stack : vector), but gave no reasons until asked"},
+    "communication": {"score": 3, "note": "Clear one-line answers; tends to give the choice without the why"}
+  },
+  "mistakes": [
+    {"tag": "tight-coupling", "detail": "Put getters in Garage that read Spot's private members instead of asking Spot"},
+    {"tag": "inheritance-over-composition", "detail": "Unsure on Stack : vector<int> (inheriting just to reuse push_back)"}
+  ],
+  "strengths": [
+    "Spotted the missing virtual destructor in the bug hunt and its real-world impact",
+    "Explained const blocks occupy() inside findFreeSpot",
+    "Used a default member initialiser and a non-const loop for mutation unprompted"
+  ],
+  "concepts": [
+    {"slug": "cpp-composition-vs-inheritance", "status": "learning"},
+    {"slug": "cpp-enum-class-const", "status": "learning"}
+  ],
+  "notes": "Module 1 session. Exercises: 2026-12-16-cpp-oop (Shape + bughunt), 2026-12-16-cpp-tools (Spot/Garage). Design instincts good; C++ syntax (access, references, . vs ->) still shaky. Next: Module 2 modeling, with a quick C++ warm-up; first guided problem tic-tac-toe will move composition and enum-class-const to ok."
+}
