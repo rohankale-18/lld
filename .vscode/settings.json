@@ -1,0 +1,9 @@
+{
+  "terminal.integrated.profiles.windows": {
+    "VS 2019 x64": {
+      "path": "cmd.exe",
+      "args": ["/k", "C:\\Program Files (x86)\\Microsoft Visual Studio\\2019\\BuildTools\\VC\\Auxiliary\\Build\\vcvars64.bat"]
+    }
+  },
+  "terminal.integrated.defaultProfile.windows": "VS 2019 x64"
+}

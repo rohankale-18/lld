@@ -1,0 +1,33 @@
+{
+  "mode": "coach",
+  "problem": "parking-lot",
+  "topic": null,
+  "date": "2026-12-20",
+  "duration_min": 150,
+  "hints_used": 12,
+  "scores": {
+    "requirements": {"score": 3, "note": "Asked about sizes, spot assignment, payment time and gate collisions once given categories to think about"},
+    "entities": {"score": 3, "note": "Found Price, Spot and Level alone; Vehicle and ParkingLot after a nudge. Price and Level had no methods at first"},
+    "relationships": {"score": 3, "note": "Pointers in Ticket right; optional<Spot> copy and vector<Spot*> needed correcting"},
+    "patterns": {"score": 3, "note": "Reached Strategy for pricing from the checkout hint, but named it Day and mixed up abstract and concrete. Not coded yet"},
+    "concurrency": {"score": 4, "note": "Raised the two-gates problem unprompted and pinpointed the check-then-act gap exactly. Lock was shown, not coded yet"},
+    "cpp_quality": {"score": 2, "note": "Wrote main.cpp with chat help: . vs ->, a missing virtual destructor, [] on a const map, name case mismatches"}
+  },
+  "mistakes": [
+    {"tag": "missing-virtual-dtor", "detail": "~Vehicle() not virtual until pointed out twice; also missed in the same day's quiz"},
+    {"tag": "tight-coupling", "detail": "Level read s.size directly instead of asking spot.canFit()"}
+  ],
+  "strengths": [
+    "Spotted the race condition between gates without a hint",
+    "Business logic in calculateFee and exit was right the first time",
+    "Correct parent constructor call and const getters"
+  ],
+  "concepts": [
+    {"slug": "modeling-nouns-verbs", "status": "learning"},
+    {"slug": "uml-relationships", "status": "learning"},
+    {"slug": "pattern-strategy", "status": "learning"},
+    {"slug": "concurrency-check-then-act", "status": "learning"},
+    {"slug": "cpp-mutex-lock-guard", "status": "learning"}
+  ],
+  "notes": "Checkpoints 1 and 2 done and running (enter, exit, hourly fee). Checkpoint 3 (PricingStrategy + lock) pending: see checkpoint-3.md. Biggest gap is C++ fluency: . vs ->, references vs copies. Build with cl in the x64 Native Tools prompt; installed g++ is too old for <optional>."
+}
